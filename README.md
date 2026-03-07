@@ -99,7 +99,7 @@ DB_HOST=localhost
 DB_PORT=5432
 DB_NAME=gulftecs
 DB_USER=postgres
-DB_PASSWORD=your_password
+DB_PASSWORD=3319
 ```
 
 ## 💻 Running the Backend
